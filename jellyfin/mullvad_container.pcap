@@ -1,0 +1,220 @@
+00:33:21.912450 IP 172.18.0.1.60833 > 172.18.0.3.5055: Flags [S], seq 3830674211, win 65535, options [mss 1240,nop,wscale 8,nop,nop,sackOK], length 0
+00:33:21.912510 IP 172.18.0.3.5055 > 172.18.0.1.60833: Flags [R.], seq 0, ack 3830674212, win 0, length 0
+00:33:21.912570 IP 172.18.0.1.51388 > 172.18.0.3.5055: Flags [S], seq 3737402891, win 65535, options [mss 1240,nop,wscale 8,nop,nop,sackOK], length 0
+00:33:21.912590 IP 172.18.0.3.5055 > 172.18.0.1.51388: Flags [R.], seq 0, ack 3737402892, win 0, length 0
+00:33:22.088221 IP 172.18.0.1.50952 > 172.18.0.3.5055: Flags [S], seq 2514176793, win 65535, options [mss 1240,nop,wscale 8,nop,nop,sackOK], length 0
+00:33:22.088263 IP 172.18.0.3.5055 > 172.18.0.1.50952: Flags [R.], seq 0, ack 2514176794, win 0, length 0
+00:33:22.526903 IP 172.18.0.1.51388 > 172.18.0.3.5055: Flags [S], seq 3737402891, win 65535, options [mss 1240,nop,wscale 8,nop,nop,sackOK], length 0
+00:33:22.526964 IP 172.18.0.3.5055 > 172.18.0.1.51388: Flags [R.], seq 0, ack 1, win 0, length 0
+00:33:22.527019 IP 172.18.0.1.60833 > 172.18.0.3.5055: Flags [S], seq 3830674211, win 65535, options [mss 1240,nop,wscale 8,nop,nop,sackOK], length 0
+00:33:22.527040 IP 172.18.0.3.5055 > 172.18.0.1.60833: Flags [R.], seq 0, ack 1, win 0, length 0
+00:33:22.602015 IP 172.18.0.1.50952 > 172.18.0.3.5055: Flags [S], seq 2514176793, win 65535, options [mss 1240,nop,wscale 8,nop,nop,sackOK], length 0
+00:33:22.602096 IP 172.18.0.3.5055 > 172.18.0.1.50952: Flags [R.], seq 0, ack 1, win 0, length 0
+00:33:23.141321 IP 172.18.0.1.60833 > 172.18.0.3.5055: Flags [S], seq 3830674211, win 65535, options [mss 1240,nop,wscale 8,nop,nop,sackOK], length 0
+00:33:23.141381 IP 172.18.0.3.5055 > 172.18.0.1.60833: Flags [R.], seq 0, ack 1, win 0, length 0
+00:33:23.141437 IP 172.18.0.1.51388 > 172.18.0.3.5055: Flags [S], seq 3737402891, win 65535, options [mss 1240,nop,wscale 8,nop,nop,sackOK], length 0
+00:33:23.141460 IP 172.18.0.3.5055 > 172.18.0.1.51388: Flags [R.], seq 0, ack 1, win 0, length 0
+00:33:23.141503 IP 172.18.0.1.50952 > 172.18.0.3.5055: Flags [S], seq 2514176793, win 65535, options [mss 1240,nop,wscale 8,nop,nop,sackOK], length 0
+00:33:23.141524 IP 172.18.0.3.5055 > 172.18.0.1.50952: Flags [R.], seq 0, ack 1, win 0, length 0
+00:33:23.755716 IP 172.18.0.1.50952 > 172.18.0.3.5055: Flags [S], seq 2514176793, win 65535, options [mss 1240,nop,wscale 8,nop,nop,sackOK], length 0
+00:33:23.755777 IP 172.18.0.3.5055 > 172.18.0.1.50952: Flags [R.], seq 0, ack 1, win 0, length 0
+00:33:23.755827 IP 172.18.0.1.60833 > 172.18.0.3.5055: Flags [S], seq 3830674211, win 65535, options [mss 1240,nop,wscale 8,nop,nop,sackOK], length 0
+00:33:23.755847 IP 172.18.0.3.5055 > 172.18.0.1.60833: Flags [R.], seq 0, ack 1, win 0, length 0
+00:33:23.755881 IP 172.18.0.1.51388 > 172.18.0.3.5055: Flags [S], seq 3737402891, win 65535, options [mss 1240,nop,wscale 8,nop,nop,sackOK], length 0
+00:33:23.755901 IP 172.18.0.3.5055 > 172.18.0.1.51388: Flags [R.], seq 0, ack 1, win 0, length 0
+00:33:24.369918 IP 172.18.0.1.50952 > 172.18.0.3.5055: Flags [S], seq 2514176793, win 65535, options [mss 1240,nop,wscale 8,nop,nop,sackOK], length 0
+00:33:24.369981 IP 172.18.0.3.5055 > 172.18.0.1.50952: Flags [R.], seq 0, ack 1, win 0, length 0
+00:33:24.370040 IP 172.18.0.1.51388 > 172.18.0.3.5055: Flags [S], seq 3737402891, win 65535, options [mss 1240,nop,wscale 8,nop,nop,sackOK], length 0
+00:33:24.370061 IP 172.18.0.3.5055 > 172.18.0.1.51388: Flags [R.], seq 0, ack 1, win 0, length 0
+00:33:24.370152 IP 172.18.0.1.60833 > 172.18.0.3.5055: Flags [S], seq 3830674211, win 65535, options [mss 1240,nop,wscale 8,nop,nop,sackOK], length 0
+00:33:24.370174 IP 172.18.0.3.5055 > 172.18.0.1.60833: Flags [R.], seq 0, ack 1, win 0, length 0
+00:33:24.394388 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [P.], seq 3065653656:3065655049, ack 3066055877, win 65535, options [nop,nop,TS val 3580199436 ecr 201078967], length 1393
+00:33:24.396070 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 1:7241, ack 1393, win 6143, options [nop,nop,TS val 201088478 ecr 3580199436], length 7240
+00:33:24.396123 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 7241:14481, ack 1393, win 6143, options [nop,nop,TS val 201088478 ecr 3580199436], length 7240
+00:33:24.402845 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 7241, win 65422, options [nop,nop,TS val 3580199448 ecr 201088478], length 0
+00:33:24.402865 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 7241, win 65535, options [nop,nop,TS val 3580199448 ecr 201088478], length 0
+00:33:24.402924 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 14481:17377, ack 1393, win 6143, options [nop,nop,TS val 201088485 ecr 3580199448], length 2896
+00:33:24.402981 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 17377:20273, ack 1393, win 6143, options [nop,nop,TS val 201088485 ecr 3580199448], length 2896
+00:33:24.403027 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 20273:23169, ack 1393, win 6143, options [nop,nop,TS val 201088485 ecr 3580199448], length 2896
+00:33:24.403056 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 23169:26065, ack 1393, win 6143, options [nop,nop,TS val 201088485 ecr 3580199448], length 2896
+00:33:24.403092 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 26065:28961, ack 1393, win 6143, options [nop,nop,TS val 201088486 ecr 3580199448], length 2896
+00:33:24.404164 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 14481, win 65422, options [nop,nop,TS val 3580199450 ecr 201088478], length 0
+00:33:24.404170 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 14481, win 65535, options [nop,nop,TS val 3580199450 ecr 201088478], length 0
+00:33:24.404192 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 28961:31857, ack 1393, win 6143, options [nop,nop,TS val 201088487 ecr 3580199450], length 2896
+00:33:24.404209 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 31857:34753, ack 1393, win 6143, options [nop,nop,TS val 201088487 ecr 3580199450], length 2896
+00:33:24.404227 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 34753:37649, ack 1393, win 6143, options [nop,nop,TS val 201088487 ecr 3580199450], length 2896
+00:33:24.404240 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 37649:40545, ack 1393, win 6143, options [nop,nop,TS val 201088487 ecr 3580199450], length 2896
+00:33:24.404255 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 40545:43441, ack 1393, win 6143, options [nop,nop,TS val 201088487 ecr 3580199450], length 2896
+00:33:24.410329 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 43441, win 65084, options [nop,nop,TS val 3580199457 ecr 201088487], length 0
+00:33:24.410341 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 43441, win 65535, options [nop,nop,TS val 3580199457 ecr 201088487], length 0
+00:33:24.410398 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 43441:49233, ack 1393, win 6143, options [nop,nop,TS val 201088493 ecr 3580199457], length 5792
+00:33:24.410448 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 49233:55025, ack 1393, win 6143, options [nop,nop,TS val 201088493 ecr 3580199457], length 5792
+00:33:24.410503 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 55025:60817, ack 1393, win 6143, options [nop,nop,TS val 201088493 ecr 3580199457], length 5792
+00:33:24.410544 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 60817:66609, ack 1393, win 6143, options [nop,nop,TS val 201088493 ecr 3580199457], length 5792
+00:33:24.410599 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 66609:72401, ack 1393, win 6143, options [nop,nop,TS val 201088493 ecr 3580199457], length 5792
+00:33:24.410638 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 72401:78193, ack 1393, win 6143, options [nop,nop,TS val 201088493 ecr 3580199457], length 5792
+00:33:24.410692 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 78193:83985, ack 1393, win 6143, options [nop,nop,TS val 201088493 ecr 3580199457], length 5792
+00:33:24.410732 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 83985:89777, ack 1393, win 6143, options [nop,nop,TS val 201088493 ecr 3580199457], length 5792
+00:33:24.410784 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 89777:95569, ack 1393, win 6143, options [nop,nop,TS val 201088493 ecr 3580199457], length 5792
+00:33:24.410831 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 95569:101361, ack 1393, win 6143, options [nop,nop,TS val 201088493 ecr 3580199457], length 5792
+00:33:24.417069 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 89777, win 64813, options [nop,nop,TS val 3580199463 ecr 201088493], length 0
+00:33:24.417089 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 89777, win 65535, options [nop,nop,TS val 3580199463 ecr 201088493], length 0
+00:33:24.417097 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 101361, win 65354, options [nop,nop,TS val 3580199463 ecr 201088493], length 0
+00:33:24.417183 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 101361:110049, ack 1393, win 6143, options [nop,nop,TS val 201088500 ecr 3580199463], length 8688
+00:33:24.417273 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 110049:118737, ack 1393, win 6143, options [nop,nop,TS val 201088500 ecr 3580199463], length 8688
+00:33:24.417323 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 118737:128873, ack 1393, win 6143, options [nop,nop,TS val 201088500 ecr 3580199463], length 10136
+00:33:24.417396 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 128873:139009, ack 1393, win 6143, options [nop,nop,TS val 201088500 ecr 3580199463], length 10136
+00:33:24.417451 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 139009:149145, ack 1393, win 6143, options [nop,nop,TS val 201088500 ecr 3580199463], length 10136
+00:33:24.417523 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 149145:159281, ack 1393, win 6143, options [nop,nop,TS val 201088500 ecr 3580199463], length 10136
+00:33:24.417576 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 159281:169417, ack 1393, win 6143, options [nop,nop,TS val 201088500 ecr 3580199463], length 10136
+00:33:24.417641 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 169417:179553, ack 1393, win 6143, options [nop,nop,TS val 201088500 ecr 3580199463], length 10136
+00:33:24.417697 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 179553:189689, ack 1393, win 6143, options [nop,nop,TS val 201088500 ecr 3580199463], length 10136
+00:33:24.417764 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 189689:199825, ack 1393, win 6143, options [nop,nop,TS val 201088500 ecr 3580199463], length 10136
+00:33:24.417817 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 199825:209961, ack 1393, win 6143, options [nop,nop,TS val 201088500 ecr 3580199463], length 10136
+00:33:24.417902 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 209961:217201, ack 1393, win 6143, options [nop,nop,TS val 201088500 ecr 3580199463], length 7240
+00:33:24.417973 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 101361, win 65535, options [nop,nop,TS val 3580199463 ecr 201088493], length 0
+00:33:24.424075 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 110049, win 65400, options [nop,nop,TS val 3580199470 ecr 201088500], length 0
+00:33:24.424099 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 110049, win 65535, options [nop,nop,TS val 3580199470 ecr 201088500], length 0
+00:33:24.424171 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 217201:228785, ack 1393, win 6143, options [nop,nop,TS val 201088507 ecr 3580199470], length 11584
+00:33:24.424265 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 228785:234577, ack 1393, win 6143, options [nop,nop,TS val 201088507 ecr 3580199470], length 5792
+00:33:24.425971 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 144801, win 64994, options [nop,nop,TS val 3580199471 ecr 201088500], length 0
+00:33:24.425991 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 144801, win 65535, options [nop,nop,TS val 3580199471 ecr 201088500], length 0
+00:33:24.425998 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 179553, win 64994, options [nop,nop,TS val 3580199471 ecr 201088500], length 0
+00:33:24.426006 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 179553, win 65535, options [nop,nop,TS val 3580199471 ecr 201088500], length 0
+00:33:24.426114 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 234577:250505, ack 1393, win 6143, options [nop,nop,TS val 201088508 ecr 3580199471], length 15928
+00:33:24.426219 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 250505:266433, ack 1393, win 6143, options [nop,nop,TS val 201088508 ecr 3580199471], length 15928
+00:33:24.426289 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 266433:288153, ack 1393, win 6143, options [nop,nop,TS val 201088509 ecr 3580199471], length 21720
+00:33:24.426408 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 195481, win 65287, options [nop,nop,TS val 3580199472 ecr 201088500], length 0
+00:33:24.426418 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 217201, win 65535, options [nop,nop,TS val 3580199472 ecr 201088500], length 0
+00:33:24.426469 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 288153:312769, ack 1393, win 6143, options [nop,nop,TS val 201088509 ecr 3580199472], length 24616
+00:33:24.426566 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 312769:337385, ack 1393, win 6143, options [nop,nop,TS val 201088509 ecr 3580199472], length 24616
+00:33:24.426661 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 337385:366345, ack 1393, win 6143, options [nop,nop,TS val 201088509 ecr 3580199472], length 28960
+00:33:24.426798 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 366345:395305, ack 1393, win 6143, options [nop,nop,TS val 201088509 ecr 3580199472], length 28960
+00:33:24.426909 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 395305:424265, ack 1393, win 6143, options [nop,nop,TS val 201088509 ecr 3580199472], length 28960
+00:33:24.427029 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 424265:448881, ack 1393, win 6143, options [nop,nop,TS val 201088509 ecr 3580199472], length 24616
+00:33:24.433926 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 234577, win 65535, options [nop,nop,TS val 3580199477 ecr 201088507], length 0
+00:33:24.433970 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 448881:480737, ack 1393, win 6143, options [nop,nop,TS val 201088516 ecr 3580199477], length 31856
+00:33:24.434142 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 480737:483633, ack 1393, win 6143, options [nop,nop,TS val 201088517 ecr 3580199477], length 2896
+00:33:24.434389 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 240369, win 65535, options [nop,nop,TS val 3580199480 ecr 201088508], length 0
+00:33:24.434401 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 275121, win 65535, options [nop,nop,TS val 3580199480 ecr 201088508], length 0
+00:33:24.434456 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 483633:525625, ack 1393, win 6143, options [nop,nop,TS val 201088517 ecr 3580199480], length 41992
+00:33:24.434632 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 525625:564721, ack 1393, win 6143, options [nop,nop,TS val 201088517 ecr 3580199480], length 39096
+00:33:24.436740 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 321457, win 65535, options [nop,nop,TS val 3580199481 ecr 201088509], length 0
+00:33:24.436745 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 344625, win 65535, options [nop,nop,TS val 3580199481 ecr 201088509], length 0
+00:33:24.436807 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 564721:613953, ack 1393, win 6143, options [nop,nop,TS val 201088519 ecr 3580199481], length 49232
+00:33:24.436884 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 613953:667529, ack 1393, win 6143, options [nop,nop,TS val 201088519 ecr 3580199481], length 53576
+00:33:24.437058 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 377929, win 65535, options [nop,nop,TS val 3580199482 ecr 201088509], length 0
+00:33:24.437064 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 412681, win 65535, options [nop,nop,TS val 3580199482 ecr 201088509], length 0
+00:33:24.437092 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 667529:728345, ack 1393, win 6143, options [nop,nop,TS val 201088520 ecr 3580199482], length 60816
+00:33:24.437187 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 728345:770337, ack 1393, win 6143, options [nop,nop,TS val 201088520 ecr 3580199482], length 41992
+00:33:24.437256 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 770337:835497, ack 1393, win 6143, options [nop,nop,TS val 201088520 ecr 3580199482], length 65160
+00:33:24.442570 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 443089, win 65535, options [nop,nop,TS val 3580199483 ecr 201088509], length 0
+00:33:24.442586 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 448881, win 65535, options [nop,nop,TS val 3580199484 ecr 201088509], length 0
+00:33:24.442642 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 835497:900657, ack 1393, win 6143, options [nop,nop,TS val 201088525 ecr 3580199483], length 65160
+00:33:24.448199 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 483633, win 65535, options [nop,nop,TS val 3580199491 ecr 201088516], length 0
+00:33:24.448208 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 529969, win 65535, options [nop,nop,TS val 3580199492 ecr 201088517], length 0
+00:33:24.448213 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 558929, win 65535, options [nop,nop,TS val 3580199492 ecr 201088517], length 0
+00:33:24.448247 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 900657:965817, ack 1393, win 6143, options [nop,nop,TS val 201088531 ecr 3580199491], length 65160
+00:33:24.448348 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 965817:1030977, ack 1393, win 6143, options [nop,nop,TS val 201088531 ecr 3580199492], length 65160
+00:33:24.448450 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 1030977:1096137, ack 1393, win 6143, options [nop,nop,TS val 201088531 ecr 3580199492], length 65160
+00:33:24.448543 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 1096137:1132337, ack 1393, win 6143, options [nop,nop,TS val 201088531 ecr 3580199492], length 36200
+00:33:24.449893 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 593681, win 65535, options [nop,nop,TS val 3580199492 ecr 201088519], length 0
+00:33:24.449903 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 628433, win 65535, options [nop,nop,TS val 3580199493 ecr 201088519], length 0
+00:33:24.449908 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 674769, win 65535, options [nop,nop,TS val 3580199494 ecr 201088519], length 0
+00:33:24.449915 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 697937, win 65535, options [nop,nop,TS val 3580199494 ecr 201088520], length 0
+00:33:24.449975 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 1132337:1197497, ack 1393, win 6143, options [nop,nop,TS val 201088532 ecr 3580199492], length 65160
+00:33:24.450121 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 1197497:1262657, ack 1393, win 6143, options [nop,nop,TS val 201088532 ecr 3580199493], length 65160
+00:33:24.450228 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 1262657:1327817, ack 1393, win 6143, options [nop,nop,TS val 201088533 ecr 3580199494], length 65160
+00:33:24.450332 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 1327817:1392977, ack 1393, win 6143, options [nop,nop,TS val 201088533 ecr 3580199494], length 65160
+00:33:24.454298 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 748617, win 65535, options [nop,nop,TS val 3580199495 ecr 201088520], length 0
+00:33:24.454317 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 794953, win 65535, options [nop,nop,TS val 3580199495 ecr 201088520], length 0
+00:33:24.454325 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 813777, win 65535, options [nop,nop,TS val 3580199495 ecr 201088520], length 0
+00:33:24.454333 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 835497, win 65535, options [nop,nop,TS val 3580199496 ecr 201088520], length 0
+00:33:24.454442 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 1392977:1458137, ack 1393, win 6143, options [nop,nop,TS val 201088537 ecr 3580199495], length 65160
+00:33:24.454668 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 1458137:1523297, ack 1393, win 6143, options [nop,nop,TS val 201088537 ecr 3580199495], length 65160
+00:33:24.454711 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 1523297:1588457, ack 1393, win 6143, options [nop,nop,TS val 201088537 ecr 3580199496], length 65160
+00:33:24.454740 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 1588457:1653617, ack 1393, win 6143, options [nop,nop,TS val 201088537 ecr 3580199496], length 65160
+00:33:24.456890 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 864457, win 65535, options [nop,nop,TS val 3580199499 ecr 201088525], length 0
+00:33:24.456910 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 899209, win 65535, options [nop,nop,TS val 3580199500 ecr 201088525], length 0
+00:33:24.456918 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 933961, win 65535, options [nop,nop,TS val 3580199501 ecr 201088531], length 0
+00:33:24.456925 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 957129, win 65535, options [nop,nop,TS val 3580199501 ecr 201088531], length 0
+00:33:24.457019 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 1653617:1718777, ack 1393, win 6143, options [nop,nop,TS val 201088539 ecr 3580199499], length 65160
+00:33:24.457065 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 1718777:1783937, ack 1393, win 6143, options [nop,nop,TS val 201088539 ecr 3580199500], length 65160
+00:33:24.457109 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 1783937:1849097, ack 1393, win 6143, options [nop,nop,TS val 201088540 ecr 3580199501], length 65160
+00:33:24.457134 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 1849097:1914257, ack 1393, win 6143, options [nop,nop,TS val 201088540 ecr 3580199501], length 65160
+00:33:24.463448 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 994777, win 65535, options [nop,nop,TS val 3580199505 ecr 201088531], length 0
+00:33:24.463460 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 1029529, win 65535, options [nop,nop,TS val 3580199505 ecr 201088531], length 0
+00:33:24.463464 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 1064281, win 65535, options [nop,nop,TS val 3580199505 ecr 201088531], length 0
+00:33:24.463468 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 1081657, win 65535, options [nop,nop,TS val 3580199506 ecr 201088531], length 0
+00:33:24.463472 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 1086001, win 65535, options [nop,nop,TS val 3580199507 ecr 201088531], length 0
+00:33:24.463526 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 1914257:1979417, ack 1393, win 6143, options [nop,nop,TS val 201088546 ecr 3580199505], length 65160
+00:33:24.463550 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 1979417:2044577, ack 1393, win 6143, options [nop,nop,TS val 201088546 ecr 3580199505], length 65160
+00:33:24.463568 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 2044577:2109737, ack 1393, win 6143, options [nop,nop,TS val 201088546 ecr 3580199507], length 65160
+00:33:24.463580 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 2109737:2174897, ack 1393, win 6143, options [nop,nop,TS val 201088546 ecr 3580199507], length 65160
+00:33:24.472267 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 1119305, win 65535, options [nop,nop,TS val 3580199510 ecr 201088531], length 0
+00:33:24.472288 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 1154057, win 65535, options [nop,nop,TS val 3580199511 ecr 201088532], length 0
+00:33:24.472296 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 1178673, win 65535, options [nop,nop,TS val 3580199512 ecr 201088532], length 0
+00:33:24.472303 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 1213425, win 65535, options [nop,nop,TS val 3580199513 ecr 201088532], length 0
+00:33:24.472311 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 1248177, win 65535, options [nop,nop,TS val 3580199513 ecr 201088532], length 0
+00:33:24.472318 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 1269897, win 65535, options [nop,nop,TS val 3580199514 ecr 201088533], length 0
+00:33:24.472439 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 2174897:2240057, ack 1393, win 6143, options [nop,nop,TS val 201088555 ecr 3580199510], length 65160
+00:33:24.472478 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 2240057:2305217, ack 1393, win 6143, options [nop,nop,TS val 201088555 ecr 3580199511], length 65160
+00:33:24.472521 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 2305217:2370377, ack 1393, win 6143, options [nop,nop,TS val 201088555 ecr 3580199514], length 65160
+00:33:24.472546 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 2370377:2435537, ack 1393, win 6143, options [nop,nop,TS val 201088555 ecr 3580199514], length 65160
+00:33:24.472581 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 2435537:2500697, ack 1393, win 6143, options [nop,nop,TS val 201088555 ecr 3580199514], length 65160
+00:33:24.478695 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 1304649, win 65535, options [nop,nop,TS val 3580199517 ecr 201088533], length 0
+00:33:24.478715 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 1336505, win 65535, options [nop,nop,TS val 3580199517 ecr 201088533], length 0
+00:33:24.478723 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 1371257, win 65535, options [nop,nop,TS val 3580199519 ecr 201088533], length 0
+00:33:24.478808 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 2500697:2565857, ack 1393, win 6143, options [nop,nop,TS val 201088561 ecr 3580199517], length 65160
+00:33:24.478846 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 2565857:2623777, ack 1393, win 6143, options [nop,nop,TS val 201088561 ecr 3580199517], length 57920
+00:33:24.478871 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 2623777:2687489, ack 1393, win 6143, options [nop,nop,TS val 201088561 ecr 3580199517], length 63712
+00:33:24.478914 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 2687489:2752649, ack 1393, win 6143, options [nop,nop,TS val 201088561 ecr 3580199519], length 65160
+00:33:24.478986 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 1406009, win 65535, options [nop,nop,TS val 3580199520 ecr 201088533], length 0
+00:33:24.478996 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 1475513, win 65535, options [nop,nop,TS val 3580199520 ecr 201088537], length 0
+00:33:24.479003 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 1524745, win 65535, options [nop,nop,TS val 3580199522 ecr 201088537], length 0
+00:33:24.479011 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 1594249, win 65535, options [nop,nop,TS val 3580199524 ecr 201088537], length 0
+00:33:24.479085 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 2752649:2817809, ack 1393, win 6143, options [nop,nop,TS val 201088561 ecr 3580199520], length 65160
+00:33:24.479115 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 2817809:2882969, ack 1393, win 6143, options [nop,nop,TS val 201088561 ecr 3580199520], length 65160
+00:33:24.479151 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 2882969:2948129, ack 1393, win 6143, options [nop,nop,TS val 201088562 ecr 3580199524], length 65160
+00:33:24.479183 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 2948129:3013289, ack 1393, win 6143, options [nop,nop,TS val 201088562 ecr 3580199524], length 65160
+00:33:24.479210 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 3013289:3030024, ack 1393, win 6143, options [nop,nop,TS val 201088562 ecr 3580199524], length 16735
+00:33:24.482938 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 1640585, win 65535, options [nop,nop,TS val 3580199525 ecr 201088537], length 0
+00:33:24.482958 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 1684025, win 65535, options [nop,nop,TS val 3580199525 ecr 201088539], length 0
+00:33:24.482966 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 1718777, win 65535, options [nop,nop,TS val 3580199525 ecr 201088539], length 0
+00:33:24.483623 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 1753529, win 65535, options [nop,nop,TS val 3580199529 ecr 201088539], length 0
+00:33:24.483643 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 1788281, win 65535, options [nop,nop,TS val 3580199529 ecr 201088539], length 0
+00:33:24.483651 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 1834617, win 65535, options [nop,nop,TS val 3580199530 ecr 201088540], length 0
+00:33:24.483659 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 1863577, win 65535, options [nop,nop,TS val 3580199530 ecr 201088540], length 0
+00:33:24.489410 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 1931633, win 65535, options [nop,nop,TS val 3580199530 ecr 201088540], length 0
+00:33:24.489431 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 1966385, win 65535, options [nop,nop,TS val 3580199535 ecr 201088546], length 0
+00:33:24.493330 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 2001137, win 65535, options [nop,nop,TS val 3580199535 ecr 201088546], length 0
+00:33:24.493351 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 2047473, win 65535, options [nop,nop,TS val 3580199536 ecr 201088546], length 0
+00:33:24.493359 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 2073537, win 65535, options [nop,nop,TS val 3580199536 ecr 201088546], length 0
+00:33:24.493366 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 2166209, win 65535, options [nop,nop,TS val 3580199539 ecr 201088546], length 0
+00:33:24.493374 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 2200961, win 65535, options [nop,nop,TS val 3580199540 ecr 201088555], length 0
+00:33:24.494932 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 2231369, win 65535, options [nop,nop,TS val 3580199540 ecr 201088555], length 0
+00:33:24.496077 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 2258881, win 65535, options [nop,nop,TS val 3580199541 ecr 201088555], length 0
+00:33:24.500143 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 2270465, win 65535, options [nop,nop,TS val 3580199542 ecr 201088555], length 0
+00:33:24.500163 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 2339969, win 65535, options [nop,nop,TS val 3580199543 ecr 201088555], length 0
+00:33:24.500171 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 2363137, win 65535, options [nop,nop,TS val 3580199544 ecr 201088555], length 0
+00:33:24.502853 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 2397889, win 65535, options [nop,nop,TS val 3580199548 ecr 201088555], length 0
+00:33:24.503461 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 2432641, win 65535, options [nop,nop,TS val 3580199548 ecr 201088555], length 0
+00:33:24.503480 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 2454361, win 65535, options [nop,nop,TS val 3580199549 ecr 201088555], length 0
+00:33:24.506966 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 2500697, win 65535, options [nop,nop,TS val 3580199551 ecr 201088555], length 0
+00:33:24.506978 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 2523865, win 65535, options [nop,nop,TS val 3580199551 ecr 201088561], length 0
+00:33:24.508198 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 2570201, win 65535, options [nop,nop,TS val 3580199552 ecr 201088561], length 0
+00:33:24.508211 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 2639705, win 65535, options [nop,nop,TS val 3580199552 ecr 201088561], length 0
+00:33:24.508215 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 2642601, win 65535, options [nop,nop,TS val 3580199552 ecr 201088561], length 0
+00:33:24.514949 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 2758441, win 65535, options [nop,nop,TS val 3580199559 ecr 201088561], length 0
+00:33:24.514969 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 2827945, win 65535, options [nop,nop,TS val 3580199561 ecr 201088561], length 0
+00:33:24.515596 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 2897449, win 65535, options [nop,nop,TS val 3580199562 ecr 201088561], length 0
+00:33:24.515620 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 2926409, win 65535, options [nop,nop,TS val 3580199562 ecr 201088562], length 0
+00:33:24.515687 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 2972745, win 65535, options [nop,nop,TS val 3580199562 ecr 201088562], length 0
+00:33:24.515695 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 3007497, win 65535, options [nop,nop,TS val 3580199563 ecr 201088562], length 0
+00:33:24.517534 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 3030024, win 65535, options [nop,nop,TS val 3580199563 ecr 201088562], length 0
+00:33:24.983833 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [P.], seq 1393:1930, ack 3030024, win 65535, options [nop,nop,TS val 3580199927 ecr 201088562], length 537
+00:33:24.983852 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [P.], seq 1930:2540, ack 3030024, win 65535, options [nop,nop,TS val 3580199927 ecr 201088562], length 610
+00:33:24.984058 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [.], ack 2540, win 6164, options [nop,nop,TS val 201089066 ecr 3580199927], length 0
+00:33:24.987219 IP 172.18.0.2.8096 > iPad.Home.58117: Flags [P.], seq 3030024:3030165, ack 2540, win 6164, options [nop,nop,TS val 201089070 ecr 3580199927], length 141
+00:33:24.991531 IP iPad.Home.58117 > 172.18.0.2.8096: Flags [.], ack 3030165, win 65535, options [nop,nop,TS val 3580200038 ecr 201089070], length 0
+

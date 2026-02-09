@@ -1,0 +1,101 @@
+services:
+  mullvad:
+    image: lscr.io/linuxserver/wireguard
+    container_name: mullvad
+    cap_add:
+      - NET_ADMIN
+      - SYS_MODULE
+    sysctls:
+      - net.ipv4.conf.all.src_valid_mark=1
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=UTC
+    volumes:
+      - /opt/arr/mullvad:/config
+      - /lib/modules:/lib/modules:ro
+    ports:
+      - "9091:9091"
+      - "7878:7878"
+      - "8989:8989"
+      - "5055:5055"
+    restart: unless-stopped
+
+  transmission:
+    image: lscr.io/linuxserver/transmission
+    container_name: transmission
+    network_mode: service:mullvad
+    volumes:
+      - /opt/arr/transmission:/config
+      - /data/downloads:/downloads
+    environment:
+      - PUID=1000
+      - PGID=1000
+    depends_on:
+      - mullvad
+
+  prowlarr:
+    image: lscr.io/linuxserver/prowlarr
+    container_name: prowlarr
+    network_mode: service:mullvad
+    volumes:
+      - /opt/arr/prowlarr:/config
+    environment:
+      - PUID=1000
+      - PGID=1000
+    depends_on:
+      - mullvad
+
+  radarr:
+    image: lscr.io/linuxserver/radarr
+    container_name: radarr
+    network_mode: service:mullvad
+    volumes:
+      - /opt/arr/radarr:/config
+      - /opt/jellyfin:/media
+      - /data/downloads:/downloads
+    environment:
+      - PUID=1000
+      - PGID=1000
+    depends_on:
+      - mullvad
+      - transmission
+
+  sonarr:
+    image: lscr.io/linuxserver/sonarr
+    container_name: sonarr
+    network_mode: service:mullvad
+    volumes:
+      - /opt/arr/sonarr:/config
+      - /opt/jellyfin:/media
+      - /data/downloads:/downloads
+    environment:
+      - PUID=1000
+      - PGID=1000
+    depends_on:
+      - mullvad
+      - transmission
+
+  jellyfin:
+    image: lscr.io/linuxserver/jellyfin
+    container_name: jellyfin
+    volumes:
+      - /opt/arr/jellyfin:/config
+      - /opt/jellyfin:/media
+    ports:
+      - "8096:8096"
+    environment:
+      - PUID=1000
+      - PGID=1000
+
+  jellyseerr:
+    image: ghcr.io/fallenbagel/jellyseerr:latest
+    container_name: jellyseerr
+    network_mode: service:mullvad
+    init: true
+    environment:
+      LOG_LEVEL: debug
+      TZ: Europe/London
+    volumes:
+      - /opt/jellyseerr:/app/config
+    restart: unless-stopped
